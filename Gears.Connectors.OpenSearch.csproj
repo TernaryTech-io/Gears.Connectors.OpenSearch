@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The OpenSearch connector, shipped with Gears (Search-Plan SR4): an OpenSearch cluster as the
+    environment's search engine, with its credential and its Test. The search pipeline's nodes
+    write to it, and the Gears server searches it, through its Search capability.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Gears.Connectors.OpenSearch</RootNamespace>
+    <Description>The Gears OpenSearch connector: an OpenSearch cluster as an environment's search engine.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\Gears.Core.csproj" />
+  </ItemGroup>
+
+</Project>
