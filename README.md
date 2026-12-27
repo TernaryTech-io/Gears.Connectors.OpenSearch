@@ -23,7 +23,10 @@ Add one to the project's Vault:
 
 ```bash
 dotnet build
+dotnet test --project tests/Gears.Connectors.OpenSearch.Tests
 ```
+
+The tests use a fake cluster. To run the checks against a real one too, set `GEARS_SEARCH_OPENSEARCH` to its address.
 
 It's built on [Gears.Core](https://github.com/TernaryTech-io/Gears.Core), at the version `GearsCoreVersion` sets in
 `Directory.Packages.props`.
